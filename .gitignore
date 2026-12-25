@@ -1,0 +1,74 @@
+# macOS / Windows system files
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+Desktop.ini
+
+# IDE and editor settings
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Python virtual environments
+.venv/
+venv/
+env/
+.conda/
+
+# Python bytecode, tooling and build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.egg-info/
+build/
+dist/
+
+# Local environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# External datasets (download or prepare locally)
+Cigarettebutt/
+SmokeDataset/
+
+# Dataset and image caches
+labels.cache
+*.npy
+
+# Pretrained weights, checkpoints and exported models
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.engine
+*.weights
+*.tflite
+*.mlmodel
+*.mlpackage
+
+# YOLO training, validation and prediction outputs
+runs/
+smoke_baseline/runs/
+smoke_baseline/weights/
+wandb/
+mlruns/
+events.out.tfevents.*
+
+# Generated local reports and logs
+smoke_baseline/dataset_audit.json
+*.log
+
+# Temporary and partial downloads
+*.tmp
+*.temp
+*.download
+*.part
